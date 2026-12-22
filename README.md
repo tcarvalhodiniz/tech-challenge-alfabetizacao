@@ -1,5 +1,5 @@
 # Pipeline Híbrido para Análise da Alfabetização no Brasil
-> **Pós-Graduação em AI Scientist – FIAP** · Tech Challenge – Fase 2
+> **Pós-Graduação em AI Scientist – FIAP**
 
 Pipeline de dados híbrida (**Batch + Streaming**) em nuvem que integra as fontes do
 **Indicador Criança Alfabetizada**, seguindo a **Arquitetura Medalhão
@@ -183,7 +183,7 @@ o ciclo **dados → modelo → decisão**.
 ## 11. Estrutura do repositório
 
 ```
-tech-challenge-alfabetizacao/
+.
 ├── config/            # configuração central (caminhos, fontes, regras de qualidade)
 ├── notebooks/         # notebooks Databricks (bronze, streaming, silver, gold)
 ├── src/
@@ -219,6 +219,6 @@ tech-challenge-alfabetizacao/
 
 ## 👤 Autor
 
-**Thiago Corrêa Carvalho Diniz** — RM 371212
+**Thiago Corrêa Carvalho Diniz**
 
 Pós-Graduação AI Scientist — FIAP
