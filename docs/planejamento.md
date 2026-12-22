@@ -1,6 +1,6 @@
 # Planejamento do Projeto
 
-Documento de acompanhamento do Tech Challenge – Fase 2 (pipeline de alfabetização).
+Documento de acompanhamento do projeto (pipeline de alfabetização).
 
 ## Objetivo
 
